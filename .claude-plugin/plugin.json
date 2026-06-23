@@ -1,0 +1,9 @@
+{
+  "name": "homelab-coolify",
+  "version": "0.1.0",
+  "description": "Deploy GitHub projects to the self-hosted Coolify PaaS on the majlis-lab homelab via natural language — read + deploy control plus auto-context that steers agents to deploy on the homelab, not locally.",
+  "author": {
+    "name": "ameeromer202-IT"
+  },
+  "mcpServers": "./.mcp.json"
+}

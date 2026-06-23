@@ -1,0 +1,22 @@
+[project]
+name = "homelab-coolify-server"
+version = "0.1.0"
+description = "MCP server wrapping the self-hosted Coolify PaaS REST API (homelab-coolify plugin)"
+readme = "README.md"
+# 3.14 is very new; pin below it so uv resolves an interpreter that has wheels
+# for the fastmcp/pydantic dependency tree.
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+homelab-coolify-server = "homelab_coolify.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["homelab_coolify"]

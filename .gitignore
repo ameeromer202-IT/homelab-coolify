@@ -1,0 +1,26 @@
+# ── Secrets — NEVER commit ──────────────────────────────────────────
+.env
+.env.*
+*.token
+*.secret
+*secret*
+.secrets/
+coolify-api-token*
+
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# ── Editor / OS ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

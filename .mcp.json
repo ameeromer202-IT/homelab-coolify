@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "homelab-coolify": {
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PLUGIN_ROOT}/server", "homelab-coolify-server"],
+      "env": {
+        "COOLIFY_BASE_URL": "${COOLIFY_BASE_URL:-http://10.0.0.34:8000}",
+        "COOLIFY_API_TOKEN": "${COOLIFY_API_TOKEN}"
+      }
+    }
+  }
+}
